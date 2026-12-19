@@ -1,0 +1,48 @@
+### ☁️ 01 · Modern system administration & automation
+
+<aside>
+⚙️
+
+Learn how modern system administrators build and manage cloud and hybrid infrastructure. Use Terraform to define infrastructure as code and Ansible to automate configuration and routine tasks. The workshop focuses on making infrastructure more consistent, repeatable, and easier to manage.
+
+</aside>
+
+- Infrastructure as code with Terraform
+- Configuration management and automation with Ansible
+- Cloud and hybrid infrastructure concepts
+
+---
+
+### 🏢 02 · Build enterprise infrastructure
+
+<aside>
+🖥️
+
+Explore how the main components of an enterprise IT environment work together. Build an infrastructure that brings servers, networking, monitoring, security, and cloud services into one environment. Participants will also explore options for managing containerized microservices.
+
+</aside>
+
+Topics include:
+
+- **Servers and applications:** Windows Server, Linux, web server management, and SQL databases
+- **Operations:** system monitoring and IT inventory with GLPI and OCS Inventory
+- **Networking:** firewalls, VPN connections, and wireless networks
+- **Containers and microservices:** explore OpenShift, Kubernetes, or Rancher
+- **Security:** Wazuh, cybersecurity, and SOC analyst practices
+- **Cloud:** explore AWS or Azure
+
+---
+
+### 🚀 03 · Take your PFE application live
+
+<aside>
+💡
+
+Turn your final-year project (PFE) into a live application by bringing its frontend, database, and infrastructure together. Connect the project to GitHub, package its services with Docker, and deploy it to the cloud. The workshop focuses on the practical steps needed to prepare an application for production.
+
+</aside>
+
+- Create the database and frontend, and launch the application using a framework
+- Connect the project to GitHub
+- Set up the application infrastructure with Docker
+- Deploy the application to the cloud
